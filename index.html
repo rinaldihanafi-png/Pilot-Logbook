@@ -1,14 +1,14 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#214a94"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-192.png"><title>PLB · Pilot Logbook</title><style>
 :root{color-scheme:light;--blue:#214a94;--ink:#172b48;--muted:#65768d;--line:#d8e1ed;--bg:#f0f4f9;--white:#fff;--accent:#eaf1ff}*{box-sizing:border-box}body{margin:0;background:var(--bg);font:15px system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink)}button,input,select{font:inherit;color:inherit}header{background:#fff;border-bottom:1px solid var(--line)}.brand{max-width:1100px;margin:auto;display:flex;align-items:center;gap:12px;padding:18px 20px}.mark{background:var(--blue);color:white;border-radius:12px;width:44px;height:44px;display:grid;place-items:center;font-weight:800;font-size:14px;letter-spacing:.04em}.brand strong{font-size:19px}.brand small{display:block;color:var(--muted)}.version{margin-left:auto;font-size:12px;color:var(--muted)}main{max-width:1100px;margin:auto;padding:20px 20px 90px}nav{display:flex;gap:6px;background:#dce5f2;padding:5px;border-radius:13px;margin-bottom:18px}nav button{flex:1;border:0;background:transparent;color:#455a77;font-weight:650;border-radius:9px;padding:12px 5px;white-space:nowrap}nav button.active{background:#fff;color:var(--blue);box-shadow:0 1px 5px #1836521c}section.panel{display:none}section.panel.active{display:block}.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:14px;box-shadow:0 3px 14px #1a366609}h1,h2,h3,p{margin:0}h1{font-size:26px;letter-spacing:-.5px}h2{font-size:18px;margin-bottom:15px}h3{font-size:15px;margin:18px 0 10px}p.help,small.help,div.help{font-size:13px;color:var(--muted);line-height:1.5;margin:7px 0 14px;display:block}label{display:block;font-size:12px;text-transform:none;font-weight:650;color:#526680;margin-bottom:6px}input,select{width:100%;min-width:0;height:45px;border:1px solid #cbd8e8;background:#f8faff;border-radius:9px;padding:9px 11px;font-size:16px;outline:none}input:focus,select:focus{border-color:var(--blue);box-shadow:0 0 0 2px #214a9418}input[type=date],input[type=month]{appearance:none;-webkit-appearance:none;min-height:45px}button{cursor:pointer;border:1px solid var(--line);background:white;border-radius:10px;font-weight:650;padding:11px 15px;min-height:43px}button.primary{background:var(--blue);border-color:var(--blue);color:#fff}button.secondary{background:var(--accent);color:var(--blue);border-color:#c6d9f5}button.danger{color:#a12736;border-color:#ebbdc3}button:disabled{opacity:.5;cursor:default}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}.full{grid-column:1/-1}.wide{width:100%}.timebox{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fbfcff}.timebox>label{color:var(--ink);font-size:13px}.clock{display:flex;gap:5px;align-items:center;margin-top:8px}.clock select{text-align:center;padding:8px 5px;font-variant-numeric:tabular-nums}.clock span{font-weight:700;color:#8797ab}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:16px}.metric{border:1px solid #d7e3f6;background:#f3f7ff;border-radius:12px;padding:12px}.metric span{font-size:12px;color:#60718a;display:block}.metric strong{font-size:23px;color:var(--blue);display:block;font-variant-numeric:tabular-nums;margin-top:4px}.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.bar>*{flex:1}.actions{display:flex;flex-wrap:wrap;gap:8px}.actions button{flex:1}.note{white-space:pre-wrap;background:#fff4db;border:1px solid #f0d69c;border-radius:10px;padding:12px;font-size:13px;color:#805b13;margin:10px 0}.error{color:#a52c37;background:#fff0f1;padding:12px;border-radius:10px;margin:10px 0;white-space:pre-wrap}.success{color:#15654d;background:#e5f6ed;padding:12px;border-radius:10px;margin:10px 0;white-space:pre-wrap}[hidden]{display:none!important}.record{border-bottom:1px solid var(--line);padding:15px 0;display:flex;gap:10px;align-items:center}.record:last-child{border-bottom:none}.record .info{flex:1;min-width:0}.record strong{display:block;font-size:17px}.record small{display:block;color:var(--muted);line-height:1.5;overflow-wrap:anywhere}.record .right{text-align:right;min-width:75px}.record .right strong{color:var(--blue);font-variant-numeric:tabular-nums}.record button{font-size:12px;min-height:32px;padding:4px 9px;margin-top:4px}.review{color:#986000!important}.tablewrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}td,th{text-align:right;padding:9px;border-bottom:1px solid var(--line);white-space:nowrap}td:first-child,th:first-child{text-align:left}th{color:var(--muted);font-weight:650}details summary{cursor:pointer;color:var(--blue);font-weight:650;margin:10px 0}dialog{width:min(94vw,600px);max-height:90vh;overflow:auto;border:none;border-radius:16px;padding:20px;color:var(--ink);box-shadow:0 20px 90px #10234455}dialog::backdrop{background:#13274477}.heading{margin-bottom:16px}.heading p{color:var(--muted);font-size:13px;margin-top:4px}.empty{text-align:center;color:var(--muted);padding:25px 5px}.split{display:grid;grid-template-columns:1fr 1fr;gap:14px}.sticky{position:sticky;bottom:0;background:#fff;padding:10px 0 0}.footer{text-align:center;color:var(--muted);font-size:12px;margin-top:20px}.pill{display:inline-block;background:#e4ecfc;color:#234986;padding:2px 7px;border-radius:6px;font-size:11px;font-weight:650}.switch{display:flex;gap:8px;align-items:center}.switch input{width:19px;height:19px}.switch label{margin:0}.mono{font-variant-numeric:tabular-nums}@media(max-width:680px){main{padding:12px 11px 70px}.brand{padding:13px 14px}.card{padding:15px;border-radius:14px}.split{display:block}.stats{gap:7px}.metric{padding:10px 8px}.metric strong{font-size:20px}.grid{gap:11px}.grid3{grid-template-columns:1fr 1fr}.timebox{padding:9px}.timebox input{padding:5px;font-size:14px}nav button{font-size:13px}h1{font-size:23px}.record strong{font-size:15px}.record small{font-size:12px}}@media(max-width:355px){.grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.metric:last-child{grid-column:1/-1}}
 .prefixed-input{display:flex;align-items:center;border:1px solid #cbd8e8;background:#f8faff;border-radius:9px;overflow:hidden;height:45px}.prefixed-input:focus-within{border-color:var(--blue);box-shadow:0 0 0 2px #214a9418}.prefix{padding:0 10px;font-weight:750;color:var(--blue);white-space:nowrap;border-right:1px solid #d8e1ed;line-height:24px}.prefixed-input input{border:0;box-shadow:none!important;height:43px;border-radius:0;background:transparent;padding-left:9px}.uppercase{text-transform:uppercase}
-</style></head><body><header><div class="brand"><div class="mark">PLB</div><div><strong>Pilot Logbook</strong><small>Personal flight records</small></div><div class="version">v2.0.1</div></div></header><main>
+</style></head><body><header><div class="brand"><div class="mark">PLB</div><div><strong>Pilot Logbook</strong><small>Personal flight records</small></div><div class="version">v2.0.2</div></div></header><main>
 <nav aria-label="Navigation"><button data-tab="entry" class="active">New Flight</button><button data-tab="records">Logbook</button><button data-tab="export">Print & Data</button></nav>
 <div id="globalError" class="error" hidden></div>
 <section id="entry" class="panel active"><div class="heading"><h1>New flight</h1><p>Record your actual duty and credited flight time.</p></div><div class="split"><div class="card"><h2>Flight details</h2><div class="grid"><div><label for="flightDate">Flight date</label><input id="flightDate" type="date"></div><div><label for="flightNo">Flight number (optional)</label><div class="prefixed-input"><span class="prefix" aria-hidden="true">GA</span><input id="flightNo" placeholder="880" maxlength="15" class="uppercase" autocapitalize="characters" aria-label="Flight number after GA"></div></div><div><label for="aircraft">Aircraft type</label><input id="aircraft" placeholder="B777-300ER" maxlength="18" list="types"><datalist id="types"><option>B777-300ER</option><option>B737-800</option><option>A330-300</option><option>A330-900</option></datalist></div><div><label for="registration">Registration</label><div class="prefixed-input"><span class="prefix" aria-hidden="true">PK-</span><input id="registration" placeholder="GIA" maxlength="3" class="uppercase" autocapitalize="characters" aria-label="Three letters after PK-"></div></div><div><label for="dep">Departure (IATA)</label><input id="dep" placeholder="CGK" maxlength="3" autocapitalize="characters" class="uppercase"></div><div><label for="arr">Arrival (IATA)</label><input id="arr" placeholder="NRT" maxlength="3" autocapitalize="characters" class="uppercase"></div></div><h3>Crew composition</h3><div class="grid"><div><label for="crew">Number of pilots</label><select id="crew"><option value="2">2 pilots · full</option><option value="3">3 pilots · ⅔</option><option value="4">4 pilots · ½</option></select></div><div><label for="role">Your position</label><select id="role"><option value="F">Active · 1st pilot</option><option value="S">Enlarged · 2nd pilot</option></select></div></div><h3>Day / night</h3><label>Credited night time (on-seat)</label><div id="nightClock" class="clock"></div><p class="help">Day time = credited flight time minus night time.</p><div class="grid"><div><label for="toEvent">Takeoff</label><select id="toEvent"><option value="">None</option><option value="D">Day</option><option value="N">Night</option></select></div><div><label for="ldEvent">Landing</label><select id="ldEvent"><option value="">None</option><option value="D">Day</option><option value="N">Night</option></select></div></div></div>
 <div class="card"><h2>Flight times</h2><label for="mode">Time reference</label><select id="mode"><option value="utc">UTC · all four times</option><option value="local">Local time · departure / arrival</option></select><div id="offsets" class="grid" hidden style="margin-top:12px"><div><label for="depOffset">Departure UTC offset (optional)</label><input id="depOffset" placeholder="+07:00"></div><div><label for="arrOffset">Arrival UTC offset (optional)</label><input id="arrOffset" placeholder="+09:00"></div><p class="help full">Known IATA codes use their time zone automatically; override with actual offset if needed.</p></div><div id="timeBoxes" class="grid" style="margin-top:14px"></div><p class="help">Select the actual calendar date for each event, including overnight flights.</p><div class="stats"><div class="metric"><span>Block time</span><strong id="rawFT">--:--</strong></div><div class="metric"><span>Loggable FT</span><strong id="loggedFT">--:--</strong></div><div class="metric"><span>Instrument</span><strong id="loggedInst">--:--</strong></div></div><div id="calcInfo" class="help"></div><div id="entryError" class="error" hidden></div><div id="entrySuccess" class="success" hidden></div><button id="saveFlight" class="primary wide">Save flight</button><button id="cancelEdit" class="wide" hidden style="margin-top:8px">Cancel edit</button></div></div></section>
 <section id="records" class="panel"><div class="heading"><h1>Logbook</h1><p id="recordCount">No flight records</p></div><div class="card"><div class="stats"><div class="metric"><span>Flight time</span><strong id="sumFT">00:00</strong></div><div class="metric"><span>1st pilot</span><strong id="sumF">00:00</strong></div><div class="metric"><span>2nd pilot</span><strong id="sumS">00:00</strong></div></div><div class="grid"><div><label for="filterMonth">Month</label><select id="filterMonth"></select></div><div><label for="filterSearch">Search</label><input id="filterSearch" placeholder="CGK, PK-GIA, GA880"></div></div><div class="switch" style="margin-top:12px"><input type="checkbox" id="reviewOnly"><label for="reviewOnly">Review only</label></div><div id="list"></div><div class="actions" id="pagination" hidden><button id="prev">Previous</button><button id="next">Next</button></div></div><div class="card"><h2>Monthly totals</h2><div class="tablewrap"><table><thead><tr><th>Month</th><th>Flights</th><th>FT</th><th>1st</th><th>2nd</th><th>Instrument</th></tr></thead><tbody id="months"></tbody></table></div></div></section>
 <section id="export" class="panel"><div class="heading"><h1>Print & data</h1><p>Import records, create a monthly logbook and keep backups.</p></div><div class="split"><div class="card"><h2>Garuda import</h2><p class="help">Import the range report (.xlsx or .csv). Credited times are retained, not calculated again. Legacy .xls must be saved as .xlsx first.</p><input type="file" id="importFile" accept=".xlsx,.csv,.txt" style="height:auto"><div id="importInfo" class="note" hidden></div><button id="importGo" class="primary wide" disabled style="margin-top:10px">Import records</button><div id="importError" class="error" hidden></div><p class="help">Blank F/S is provisionally assigned to 1st pilot. Missing aircraft type, signed durations and inconsistent totals are marked for review. Duplicates are skipped.</p><h2>Backup & restore</h2><div class="actions"><button id="backup" class="secondary">Backup JSON</button><button id="csv" class="secondary">Export CSV</button></div><p class="help">Data stays in this browser. Keep a JSON backup before updating, changing phone or clearing browser data.</p><label for="restoreFile">Restore PLB backup (replaces existing data)</label><input type="file" id="restoreFile" accept=".json" style="height:auto"><button id="restore" class="wide" style="margin-top:10px">Restore backup</button><div id="dataMessage" hidden></div><details><summary>Delete records</summary><label for="clearMonth">Select month to clear</label><input type="month" id="clearMonth"><button class="danger wide" id="clearSelected" style="margin-top:8px">Clear selected month</button><button id="clearAll" class="danger wide" style="margin-top:8px">Clear all data</button></details></div>
-<div class="card"><h2>Print logbook</h2><p class="help">Physical logbook · 400 × 170 mm open spread · 30 flight rows per spread · monthly pages, including NIL months.</p><div class="grid"><div><label for="printStart">From month</label><input type="month" id="printStart"></div><div><label for="printEnd">Through month</label><input type="month" id="printEnd"></div><div class="full"><label for="printFormat">PDF layout</label><select id="printFormat"><option value="spread">Physical book — open spread (400 × 170 mm)</option><option value="leaves">Physical book — separate pages (200 × 170 mm)</option><option value="a4">Legacy A4 landscape (v1.0)</option></select></div><div id="pageNumberField" class="full"><label for="startPage">First left page number (even)</label><input type="number" id="startPage" value="2" min="0" max="99998" step="2" inputmode="numeric"></div></div><details><summary>Opening balance before all stored records</summary><p class="help">Set prior totals only if earlier flights are not stored. Records before your selected print period are added automatically. Default: zero.</p><div id="openingFields" class="grid"></div><button id="saveOpening" class="secondary wide" style="margin-top:10px">Save opening balance</button></details><div id="printSummary" class="note"></div><button id="makePDF" class="primary wide">Download PDF</button><p class="help"><span id="printInstructions">Select Actual size / 100% (no scaling). A3 or larger paper is required for the complete spread. Check flagged entries before Chief Pilot certification.</span></p><div id="printError" class="error" hidden></div></div></div></section>
+<div class="card"><h2>Print logbook</h2><p class="help">Physical logbook · 400 × 170 mm open spread · 30 flight rows per spread · monthly pages, including NIL months.</p><div class="grid"><div><label for="printStart">From month</label><input type="month" id="printStart"></div><div><label for="printEnd">Through month</label><input type="month" id="printEnd"></div><div class="full"><label for="printFormat">PDF layout</label><select id="printFormat"><option value="spread">Physical book — open spread (400 × 170 mm)</option><option value="leaves">Physical book — separate pages (200 × 170 mm)</option><option value="a4">Legacy A4 landscape (v1.0)</option></select></div><div id="pageNumberField" class="full"><label for="startPage">First left page number (even)</label><input type="number" id="startPage" value="2" min="0" max="99998" step="2" inputmode="numeric"></div></div><details><summary>PDF font — Aptos setup</summary><p class="help" id="aptosStatus">Checking local font...</p><p class="help">For an embedded Aptos font in the physical PDF, <a href="https://www.microsoft.com/en-us/download/details.aspx?id=106087" target="_blank" rel="noopener noreferrer">download Microsoft Aptos Fonts 4.40</a>, extract the ZIP and select both <strong>Aptos.ttf</strong> and <strong>Aptos-Bold.ttf</strong> below. This is a one-time setup per device/browser. The font files stay on this device.</p><label for="aptosFiles">Regular and Bold (.ttf files)</label><input type="file" id="aptosFiles" accept=".ttf" multiple style="height:auto"><div class="actions" style="margin-top:8px"><button id="installAptos" class="secondary">Install Aptos</button><button id="removeAptos" class="secondary">Use Helvetica</button></div><p class="help">Legacy A4 retains its original style. If Aptos is not installed, physical PDF uses modern Helvetica.</p></details><details><summary>Opening balance before all stored records</summary><p class="help">Set prior totals only if earlier flights are not stored. Records before your selected print period are added automatically. Default: zero.</p><div id="openingFields" class="grid"></div><button id="saveOpening" class="secondary wide" style="margin-top:10px">Save opening balance</button></details><div id="printSummary" class="note"></div><button id="makePDF" class="primary wide">Download PDF</button><p class="help"><span id="printInstructions">Select Actual size / 100% (no scaling). A3 or larger paper is required for the complete spread. Check flagged entries before Chief Pilot certification.</span></p><div id="printError" class="error" hidden></div></div></div></section>
 <div class="footer" id="storageStatus">Local storage · No account required</div></main>
 <dialog id="editDialog"><h2>Edit logged record</h2><p class="help">Edit credited values directly. Imported flight time is never recalculated automatically.</p><div class="grid" id="editFields"></div><div id="editError" class="error" hidden></div><div class="actions" style="margin-top:15px"><button id="editSave" class="primary">Save changes</button><button id="editCancel">Cancel</button><button id="editDelete" class="danger">Delete</button></div></dialog>
 <script>
@@ -107,26 +107,101 @@ function makeLegacyPDF(plan){
 }
 // Vector PDF at exact physical dimensions. All positions below are millimetres.
 // The fold is 200 mm from the left edge; each 190 mm region excludes its 10 mm binding allowance.
+// Optional local Aptos setup. The font files are not shipped with PLB.
+// Metrics and fingerprints are for Microsoft's official Aptos 4.40 Regular/Bold TTFs.
+// The font files permit editable document embedding (OS/2 fsType = 8).
+const APTOS_METRICS=[{"name":"Aptos","sha256":"01bbd2d3bd483045e1dbf4f106935cb86478b937f8d334258ad12eea60554a05","widths":[203,293,370,537,534,826,643,210,293,293,457,534,286,340,286,339,534,534,534,534,534,534,534,534,534,534,286,286,534,534,534,501,895,589,604,692,686,556,524,708,707,260,331,568,500,790,706,732,577,732,606,566,479,681,585,892,553,540,516,294,339,294,534,460,552,531,561,525,561,527,301,484,551,239,239,487,260,853,551,552,561,561,334,486,323,559,452,721,442,452,438,294,270,294,534],"bbox":[-500,-275,1182,1010],"ascent":939,"descent":-282,"capHeight":657,"stemV":80,"fsType":8,"length":220832},{"name":"Aptos-Bold","sha256":"ae318584be8737164e24842e0b27ab180ee6761c1bedd799f5a29c93a8a4e65c","widths":[203,293,420,537,534,841,677,232,293,293,457,534,300,340,300,387,534,534,534,534,534,534,534,534,534,534,300,300,534,534,534,518,900,620,619,707,707,573,537,718,729,294,367,623,512,821,723,737,605,737,634,598,505,696,617,940,599,586,547,337,387,337,534,460,552,552,586,549,586,556,335,511,579,268,268,534,296,889,579,573,586,586,369,516,355,582,494,761,495,494,466,337,270,337,534],"bbox":[-542,-275,1342,1010],"ascent":939,"descent":-282,"capHeight":657,"stemV":120,"fsType":8,"length":221408}];
+let aptosFonts=null;
+const aptosStatus=(text)=>{$('aptosStatus').textContent=text};
+async function verifyAptosPair(files){
+ if(files.length!==2)throw Error('Select Aptos.ttf and Aptos-Bold.ttf together from the official Microsoft download.');
+ const ordered=[];
+ for(const bytes of files){
+  if(!bytes||!APTOS_METRICS.some(m=>m.length===bytes.byteLength))throw Error('The selected font is not from the supported Microsoft Aptos 4.40 package.');
+  if(!globalThis.crypto?.subtle)throw Error('Font verification requires a secure browser context. Open PLB on its HTTPS address.');
+  const digest=Array.from(new Uint8Array(await globalThis.crypto.subtle.digest('SHA-256',bytes)),v=>v.toString(16).padStart(2,'0')).join('');
+  const i=APTOS_METRICS.findIndex(m=>m.sha256===digest);
+  if(i<0||ordered[i])throw Error('Select the original Aptos.ttf and Aptos-Bold.ttf from the Microsoft Aptos 4.40 download.');
+  ordered[i]=bytes;
+ }
+ if(!ordered[0]||!ordered[1])throw Error('Both Aptos Regular and Bold are required.');
+ return ordered;
+}
+function openAptosDB(){
+ return new Promise((resolve,reject)=>{
+  if(!globalThis.indexedDB){reject(Error('Local font storage is unavailable.'));return}
+  const req=indexedDB.open('plb-fonts-v1',1);
+  req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('fonts'))req.result.createObjectStore('fonts')};
+  req.onsuccess=()=>resolve(req.result);
+  req.onerror=()=>reject(req.error||Error('Unable to open local font storage.'));
+  req.onblocked=()=>reject(Error('Close other PLB tabs and try again.'));
+ });
+}
+async function aptosDB(action,pair){
+ const db=await openAptosDB();
+ try{return await new Promise((resolve,reject)=>{
+  const tx=db.transaction('fonts',action==='read'?'readonly':'readwrite'),store=tx.objectStore('fonts');
+  const req=action==='read'?store.get('aptos'):action==='put'?store.put(pair,'aptos'):store.delete('aptos');
+  tx.oncomplete=()=>resolve(req.result);tx.onerror=()=>reject(tx.error||Error('Local font storage failed.'));tx.onabort=()=>reject(tx.error||Error('Local font storage was aborted.'));
+ })}finally{db.close()}
+}
+const aptosReady=(async()=>{
+ try{
+  const saved=await aptosDB('read');
+  if(saved){aptosFonts=await verifyAptosPair(saved);aptosStatus('Aptos Regular & Bold active (embedded in the physical PDF).')}
+  else aptosStatus('Helvetica active. Install Aptos once to use it in the physical PDF.');
+ }catch(e){aptosStatus('Helvetica active. Local Aptos is not available; you can install the font files below.')}
+})();
+$('installAptos').onclick=async()=>{
+ await aptosReady;let was=aptosFonts;$('installAptos').disabled=true;$('removeAptos').disabled=true;
+ try{
+  const files=Array.from($('aptosFiles').files||[]);
+  if(files.length!==2||files.some(f=>f.size>500000))throw Error('Select the two official font files: Aptos.ttf and Aptos-Bold.ttf.');
+  const pair=await verifyAptosPair(await Promise.all(files.map(f=>f.arrayBuffer())));
+  aptosFonts=pair;
+  try{await aptosDB('put',pair);aptosStatus('Aptos Regular & Bold active (embedded in the physical PDF).')}
+  catch(e){aptosStatus('Aptos active for this session only. Local storage unavailable; select fonts again after a reload.')}
+  $('aptosFiles').value='';
+ }catch(e){aptosFonts=was;aptosStatus((was?'Aptos remains active. ':'Helvetica remains active. ')+e.message)}
+ finally{$('installAptos').disabled=false;$('removeAptos').disabled=false}
+};
+$('removeAptos').onclick=async()=>{
+ await aptosReady;$('installAptos').disabled=true;$('removeAptos').disabled=true;
+ try{await aptosDB('delete');aptosFonts=null;aptosStatus('Helvetica active. Aptos has been removed from local storage.')}
+ catch(e){aptosFonts=null;aptosStatus('Helvetica active for this session. Unable to clear stored fonts; they may return after reload.')}
+ finally{$('installAptos').disabled=false;$('removeAptos').disabled=false}
+};
+
 function makePhysicalPDF(plan){
  const enc=new TextEncoder(),chunks=[],offsets=[0];let pos=0;
  const push=x=>{let b=typeof x==='string'?enc.encode(x):x;chunks.push(b);pos+=b.length};
  const obj=(i,s)=>{offsets[i]=pos;push(i+' 0 obj\n'+s+'\nendobj\n')};
- const stream=(i,s)=>{const b=enc.encode(s);offsets[i]=pos;push(i+' 0 obj\n<< /Length '+b.length+' >>\nstream\n');push(b);push('\nendstream\nendobj\n')};
+ const stream=(i,s,extra='')=>{const b=typeof s==='string'?enc.encode(s):s;offsets[i]=pos;push(i+' 0 obj\n<< /Length '+b.length+' '+extra+' >>\nstream\n');push(b);push('\nendstream\nendobj\n')};
  const mm=72/25.4,h=170*mm,leaf=plan.format==='leaves',w=(leaf?200:400)*mm;
  const N=x=>x.toFixed(3),ascii=s=>String(s??'').replace(/[^\x20-\x7e]/g,'?'),escape=s=>ascii(s).replace(/([\\()])/g,'\\$1');
  const monthNames=['JANUARY','FEBRUARY','MARCH','APRIL','MAY','JUNE','JULY','AUGUST','SEPTEMBER','OCTOBER','NOVEMBER','DECEMBER'];
  const black='0.12 0.15 0.20',rules='0.40 0.53 0.64',border='0.17 0.25 0.35';
- // Exact standard PDF font advance widths for ASCII (Helvetica, Helvetica-Bold, Times-Roman).
+ // Exact standard PDF font advance widths for ASCII. Superseded by verified Aptos metrics when installed.
  // This prevents long headings (e.g. CAT II / III) appearing off-center.
- const pdfFontWidths=[[278,278,355,556,556,889,667,191,333,333,389,584,278,333,278,278,556,556,556,556,556,556,556,556,556,556,278,278,584,584,584,556,1015,667,667,722,722,667,611,778,722,278,500,667,556,833,722,778,667,778,722,667,611,722,667,944,667,667,611,278,278,278,469,556,333,556,556,500,556,556,278,556,556,222,222,500,222,833,556,556,556,556,333,500,278,556,500,722,500,500,500,334,260,334,584],[278,333,474,556,556,889,722,238,333,333,389,584,278,333,278,278,556,556,556,556,556,556,556,556,556,556,333,333,584,584,584,611,975,722,722,722,722,667,611,778,722,278,556,722,611,833,722,778,667,778,722,667,611,722,667,944,667,667,611,333,278,333,584,556,333,556,611,556,611,556,333,611,611,278,278,556,278,889,611,611,611,611,389,556,333,611,556,778,556,556,500,389,280,389,584],[250,333,408,500,500,833,778,180,333,333,500,564,250,333,250,278,500,500,500,500,500,500,500,500,500,500,278,278,564,564,564,444,921,722,667,667,722,611,556,722,722,333,389,722,611,889,722,722,556,722,667,556,611,722,722,944,722,722,611,333,278,333,469,500,333,444,500,444,500,444,333,500,500,278,278,500,278,778,500,500,500,500,333,389,278,500,500,722,500,500,444,480,200,480,541]];
+ const standardWidths=[[278,278,355,556,556,889,667,191,333,333,389,584,278,333,278,278,556,556,556,556,556,556,556,556,556,556,278,278,584,584,584,556,1015,667,667,722,722,667,611,778,722,278,500,667,556,833,722,778,667,778,722,667,611,722,667,944,667,667,611,278,278,278,469,556,333,556,556,500,556,556,278,556,556,222,222,500,222,833,556,556,556,556,333,500,278,556,500,722,500,500,500,334,260,334,584],[278,333,474,556,556,889,722,238,333,333,389,584,278,333,278,278,556,556,556,556,556,556,556,556,556,556,333,333,584,584,584,611,975,722,722,722,722,667,611,778,722,278,556,722,611,833,722,778,667,778,722,667,611,722,667,944,667,667,611,333,278,333,584,556,333,556,611,556,611,556,333,611,611,278,278,556,278,889,611,611,611,611,389,556,333,611,556,778,556,556,500,389,280,389,584],[250,333,408,500,500,833,778,180,333,333,500,564,250,333,250,278,500,500,500,500,500,500,500,500,500,500,278,278,564,564,564,444,921,722,667,667,722,611,556,722,722,333,389,722,611,889,722,722,556,722,667,556,611,722,722,944,722,722,611,333,278,333,469,500,333,444,500,444,500,444,333,500,500,278,278,500,278,778,500,500,500,500,333,389,278,500,500,722,500,500,444,480,200,480,541]];
+ const activeFonts=aptosFonts;const pdfFontWidths=activeFonts?APTOS_METRICS.map(m=>m.widths):standardWidths.slice(0,2);
+ const firstPageObj=activeFonts?9:5;
  const measure=(s,size,font)=>[...ascii(s)].reduce((a,c)=>a+pdfFontWidths[font-1][c.charCodeAt(0)-32],0)*size/1000;
  const pageCount=plan.pages.length*(leaf?2:1);
  push('%PDF-1.4\n%PLB-v2\n');
  obj(1,'<< /Type /Catalog /Pages 2 0 R /ViewerPreferences << /PrintScaling /None >> >>');
- obj(2,'<< /Type /Pages /Count '+pageCount+' /Kids ['+Array.from({length:pageCount},(_,i)=>(6+i*2)+' 0 R').join(' ')+'] >>');
- obj(3,'<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>');
- obj(4,'<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>');
- obj(5,'<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>');
+ obj(2,'<< /Type /Pages /Count '+pageCount+' /Kids ['+Array.from({length:pageCount},(_,i)=>(firstPageObj+i*2)+' 0 R').join(' ')+'] >>');
+ if(activeFonts){
+  APTOS_METRICS.forEach((m,i)=>{
+   const fontId=3+i,descriptor=5+i*2,fontFile=descriptor+1;
+   obj(fontId,'<< /Type /Font /Subtype /TrueType /BaseFont /'+m.name+' /FirstChar 32 /LastChar 126 /Widths ['+m.widths.join(' ')+'] /Encoding /WinAnsiEncoding /FontDescriptor '+descriptor+' 0 R >>');
+   obj(descriptor,'<< /Type /FontDescriptor /FontName /'+m.name+' /Flags 32 /FontBBox ['+m.bbox.join(' ')+'] /ItalicAngle 0 /Ascent '+m.ascent+' /Descent '+m.descent+' /CapHeight '+m.capHeight+' /StemV '+m.stemV+' /FontFile2 '+fontFile+' 0 R >>');
+   stream(fontFile,new Uint8Array(activeFonts[i]),'/Length1 '+m.length);
+  });
+ }else{
+  obj(3,'<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>');
+  obj(4,'<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>');
+ }
  let pageIndex=0;
  function canvas(){
   const cmds=[];
@@ -140,7 +215,7 @@ function makePhysicalPDF(plan){
   return {cmds,line,tx};
  }
  const top=15,mid=24.5,body=34.5,rowH=3.58,end=body+PHYSICAL_ROWS*rowH,totalEnd=end+4.6;
- const header=(c,v,a,b,y,size=10)=>c.tx(v,(a+b)/2,y,{size,font:3,align:'center',max:b-a-1.6});
+ const header=(c,v,a,b,y,size=10)=>c.tx(v,(a+b)/2,y,{size,font:2,align:'center',max:b-a-1.6});
  const dataText=(c,v,a,b,y,opts={})=>c.tx(v,(a+b)/2,y,{size:8,align:'center',max:b-a-1.4,...opts});
  function rowRules(c,a,b){
   for(let i=1;i<PHYSICAL_ROWS;i++)c.line(a,body+i*rowH,b,body+i*rowH,{thick:.26,color:rules});
@@ -148,36 +223,36 @@ function makePhysicalPDF(plan){
  }
  function left(c,p,num,shift){
   let a=5+shift,b=190+shift,x=[a,a+23,a+46,a+70,b];
-  c.tx(num,a,12,{font:3,size:10}); if(p.parts>1)c.tx('Part '+p.part+' of '+p.parts,b,12,{size:8,align:'right'});
+  c.tx(num,a,12,{font:1,size:10}); if(p.parts>1)c.tx('Part '+p.part+' of '+p.parts,b,12,{size:8,align:'right'});
   rowRules(c,a,b);c.line(a,top,a,totalEnd);c.line(b,top,b,totalEnd);
   c.line(x[3],top,x[3],end);c.line(a,mid,x[3],mid);
   c.line(a+39,top,a+39,mid);for(let i of [1,2])c.line(x[i],mid,x[i],end);
-  c.tx('Month: '+monthNames[+p.month.slice(5)-1],a+2,21.5,{font:3,size:10,max:36});
-  c.tx('Year: '+p.month.slice(0,4),a+41,21.5,{font:3,size:10,max:27});
-  header(c,'Date',x[0],x[1],30.6);header(c,'Type of',x[1],x[2],28.3,9);header(c,'Aircraft',x[1],x[2],32,9);header(c,'Registration',x[2],x[3],30.6,9.5);header(c,'R O U T E',x[3],b,26.1,12);
+  c.tx('Month: '+monthNames[+p.month.slice(5)-1],a+2,21.5,{font:2,size:10,max:36});
+  c.tx('Year: '+p.month.slice(0,4),a+41,21.5,{font:2,size:10,max:27});
+  header(c,'Date',x[0],x[1],30.6);header(c,'Type of',x[1],x[2],28.3,9);header(c,'Aircraft',x[1],x[2],32,9);header(c,'Registration',x[2],x[3],30.6,9.5);header(c,'ROUTE',x[3],b,26.1,12);
   if(!p.rows.length)dataText(c,'NIL',x[3],b,body+2.6,{font:2});
   p.rows.forEach((r,i)=>{
    const y=body+i*rowH+2.6,vals=[r.date.slice(8),r.type||'',r.reg,r.dep+' - '+r.arr];
    vals.forEach((v,j)=>dataText(c,v,x[j],x[j+1],y))
   });
   // Match the book: the spread's total is printed beside Total on the same ruled row.
-  c.tx('Total',b-29,end+3.1,{font:3,size:10,align:'right'});
+  c.tx('Total',b-29,end+3.1,{font:2,size:10,align:'right'});
   c.tx(fmt(p.total.ft),b-8,end+3.1,{font:2,size:9.5,align:'right',max:18});
   const split=v=>Math.floor(v/60)+' Hrs  '+pad(v%60)+' mins';
   c.tx('Brought forward: '+split(p.brought.ft),a,151.0,{size:8.5});
   // In a one-spread month the total above already is the monthly total.
   // Show the cumulative month total separately only if the month spans multiple spreads.
   if(p.parts>1&&p.part>1)c.tx((p.part===p.parts?'Monthly total: ':'Month to date: ')+split(p.monthTotal.ft),b,151.0,{size:8.5,align:'right'});
-  c.tx('Grand Total:  '+split(p.carried.ft),a,157.8,{font:3,size:11});
+  c.tx('Grand Total:  '+split(p.carried.ft),a,157.8,{font:2,size:11});
  }
  function right(c,p,num,shift){
   let a=210+shift,b=395+shift;
   // 3rd Pilot DAY & NIGHT are intentionally removed; remaining columns receive the available space.
   const weights=[20,20,20,20,20,19,11,11,11,11,11,11],sum=weights.reduce((a,b)=>a+b,0),x=[a];
   weights.forEach(v=>x.push(x.at(-1)+(b-a)*v/sum));
-  c.tx(num,b,12,{font:3,size:10,align:'right'});
+  c.tx(num,b,12,{font:1,size:10,align:'right'});
   rowRules(c,a,b);c.line(a,top,a,totalEnd);c.line(b,top,b,totalEnd);c.line(a,mid,b,mid);
-  let groups=[[0,2,'D A Y'],[2,4,'N I G H T'],[4,6,'INSTRUMENT'],[6,8,'D A Y'],[8,10,'NIGHT'],[10,12,'CAT II / III']];
+  let groups=[[0,2,'DAY'],[2,4,'NIGHT'],[4,6,'INSTRUMENT'],[6,8,'DAY'],[8,10,'NIGHT'],[10,12,'CAT II / III']];
   for(const [i,j,label] of groups)header(c,label,x[i]+(i?.55:0),x[j],21.1,10);
   for(let i=1;i<12;i++){let group=i%2===0;c.line(x[i],group?top:mid,x[i],totalEnd);if(group)c.line(x[i]+.55,top,x[i]+.55,totalEnd,{thick:.38})}
   const labels=[['1st','Pilot'],['2nd','Pilot'],['1st','Pilot'],['2nd','Pilot'],['Actual'],['Sim.'],['Take','Off'],['LDG'],['Take','Off'],['LDG'],['CAT','II'],['CAT','III']];
@@ -198,16 +273,16 @@ function makePhysicalPDF(plan){
   p.rows.forEach((r,i)=>cells(r,body+i*rowH+2.6));
   cells(p.total,end+3.1,true);
   c.line(b-54,158,b,158,{thick:.45});
-  c.tx('Chief Pilot',b-27,162.4,{align:'center',font:3,size:9});
+  c.tx('Chief Pilot',b-27,162.4,{align:'center',font:1,size:9});
  }
  function writePage(c){
-  const oid=6+pageIndex++*2;obj(oid,'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 '+N(w)+' '+N(h)+'] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents '+(oid+1)+' 0 R >>');stream(oid+1,c.cmds.join('\n'))
+  const oid=firstPageObj+pageIndex++*2;obj(oid,'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 '+N(w)+' '+N(h)+'] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents '+(oid+1)+' 0 R >>');stream(oid+1,c.cmds.join('\n'))
  }
  plan.pages.forEach((p,i)=>{let num=plan.startPage+2*i,c=canvas();left(c,p,num,0);if(leaf){writePage(c);c=canvas();right(c,p,num+1,-200);writePage(c)}else{right(c,p,num+1,0);writePage(c)}});
  let xref=pos;push('xref\n0 '+offsets.length+'\n0000000000 65535 f \n');for(let i=1;i<offsets.length;i++)push(String(offsets[i]).padStart(10,'0')+' 00000 n \n');push('trailer\n<< /Size '+offsets.length+' /Root 1 0 R >>\nstartxref\n'+xref+'\n%%EOF\n');
  return new Blob(chunks,{type:'application/pdf'});
 }
 
-$('makePDF').onclick=()=>{try{let p=printPlan();if(p.rows.some(r=>r.review.length)&&!confirm('Some flights need review. Generate a PDF for verification anyway?'))return;download(p.format==='a4'?makeLegacyPDF(p):makePhysicalPDF(p),'PLB-'+p.a+'-to-'+p.b+'-'+p.format+'.pdf');msg('printError','PDF generated. Review before signing.','success')}catch(e){msg('printError',e.message)}};
+$('makePDF').onclick=async()=>{try{await aptosReady;let p=printPlan();if(p.rows.some(r=>r.review.length)&&!confirm('Some flights need review. Generate a PDF for verification anyway?'))return;download(p.format==='a4'?makeLegacyPDF(p):makePhysicalPDF(p),'PLB-'+p.a+'-to-'+p.b+'-'+p.format+'.pdf');msg('printError','PDF generated. Review before signing.','success')}catch(e){msg('printError',e.message)}};
 loadOpening();refresh();calculate();if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{$('storageStatus').textContent='Offline-ready · Local storage · No account required'}).catch(()=>{$('storageStatus').textContent='Local storage · Offline installation unavailable'});
 </script></body></html>
