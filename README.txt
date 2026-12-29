@@ -1,4 +1,4 @@
-PLB — PILOT LOGBOOK v2.0.2
+PLB — PILOT LOGBOOK v2.0.3
 Private personal logbook / trial build
 
 UPDATE EXISTING GITHUB PAGES
@@ -9,7 +9,7 @@ UPDATE EXISTING GITHUB PAGES
    root (not into a subfolder). Commit to the same deployment branch.
    Do not create a new repository or change the GitHub Pages URL.
 3. Wait for GitHub Pages deployment. Close and reopen the installed app
-   or refresh the existing browser tab while online until v2.0.2 appears.
+   or refresh the existing browser tab while online until v2.0.3 appears.
    The service worker installs a new cache; open once online before
    using offline. Do not clear Safari/browser website data.
 4. Verify the original flight records and opening balance are present.
@@ -59,17 +59,9 @@ IMPORT
 - Garuda report period (when present) retains NIL months before/after flights.
 
 PRINT
-- Physical PDF typography: Aptos Regular/Bold (when installed), otherwise
-  Helvetica Regular/Bold. All headers/totals use Bold; the data uses Regular.
-- Aptos setup is optional and one-time per device/browser: Print & Data >
-  PDF font — Aptos setup. Download the official Microsoft Aptos Fonts
-  4.40 package from https://www.microsoft.com/en-us/download/details.aspx?id=106087,
-  extract it, select Aptos.ttf and Aptos-Bold.ttf together and click
-  Install Aptos. Verified original font files are stored locally and
-  embedded in the physical PDF so the printer need not install Aptos.
-  The font files are not part of this source ZIP or uploaded to GitHub.
-  Legacy A4 remains unchanged. If local font storage is unavailable, the
-  font is available for the current session only.
+- PDF typography: Helvetica Regular/Bold, no font installation.
+- Default print range: January through December 2027; earlier months remain selectable.
+- Opening balance editor removed; existing saved balances are preserved for backup compatibility and cumulative totals.
 - Physical book open spread: 400 x 170 mm, 190 mm usable region per
   side, 20 mm binding zone (10 mm each side of the center fold).
   A 5 mm outer margin is retained; column widths are estimated from
